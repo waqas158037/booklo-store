@@ -15,12 +15,12 @@ function WalletCard({ wallet }: { wallet: Wallet }) {
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1800);
     } catch {
-      /* clipboard unavailable — number is still visible to copy manually */
+      /* clipboard unavailable, number is still visible to copy manually */
     }
   };
   return (
     <li className="rounded-2xl border border-beige bg-paper p-5">
-      <p className="font-display text-xl text-ink">{wallet.name}</p>
+      <p className="font-display text-lg font-semibold text-ink">{wallet.name}</p>
       <dl className="mt-3 space-y-2 text-sm">
         <div>
           <dt className="text-xs text-muted">{t.payment.account}</dt>
@@ -59,7 +59,7 @@ export function PaymentDetails({ defaultOpen = false, collapsible = true }: { de
     <div className="rounded-3xl border border-beige bg-ivory p-6 sm:p-8">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
         <div>
-          <h3 className="font-display text-2xl text-ink">{t.payment.heading}</h3>
+          <h3 className="font-display text-xl font-semibold text-ink">{t.payment.heading}</h3>
           <p className="mt-1.5 text-sm text-muted">
             {t.payment.intro} <span className="ltr-iso font-semibold text-ink">{book.price.display}</span>
           </p>

@@ -23,7 +23,7 @@ export function ForYou() {
               <span className="font-display text-sm text-gold-deep" aria-hidden="true">
                 {String(i + 1).padStart(2, "0")}
               </span>
-              <p className="mt-8 font-display text-[1.35rem] leading-snug text-ink">{line}</p>
+              <p className="mt-8 font-display text-lg leading-snug font-medium text-ink">{line}</p>
               <span aria-hidden="true" className="absolute start-7 bottom-0 h-0.5 w-0 bg-gold transition-all duration-500 group-hover:w-12" />
             </m.li>
           ))}

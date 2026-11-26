@@ -36,8 +36,8 @@ export function Logo({ tone = "ivory", className = "" }: { tone?: Tone; classNam
   return (
     <span className={`inline-flex items-center gap-2.5 ${className}`} dir="ltr" lang="en">
       <LogoMark tone={tone} className="h-8 w-auto shrink-0 sm:h-9" />
-      <span className="flex flex-col items-center leading-none font-[family-name:var(--font-inter)]">
-        <span className="text-[1.35rem] font-extrabold tracking-[-0.03em] sm:text-[1.5rem]">
+      <span className="flex flex-col items-center leading-none font-[family-name:var(--font-poppins)]">
+        <span className="text-[1.35rem] font-bold tracking-[-0.03em] sm:text-[1.5rem]">
           <span className={tone === "ivory" ? "text-ivory" : "text-ink"}>Book</span>
           <span style={{ color: ORANGE }}>lo</span>
         </span>

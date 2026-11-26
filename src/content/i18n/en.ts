@@ -47,30 +47,30 @@ export const en = {
   },
   prologue: {
     kicker: "Prologue",
-    heading: "Some Goodbyes Are Never Spoken.",
+    heading: "Some Goodbyes Are Never Spoken",
     paragraphs: [
       "Sometimes a person leaves home not because they want to.",
       "They leave because someone has to take responsibility.",
-      "The Life Left Behind follows what happens when youth, dreams, friendship and freedom collide with the quiet weight of family — and nobody says goodbye out loud.",
+      "The Life Left Behind is about a young man whose friends, sport and freedom give way to his family's needs, almost overnight. Nobody says goodbye out loud. He just packs a bag and goes.",
     ],
   },
   story: {
     kicker: "The Story",
-    beforeHeading: "Before Responsibility, There Was a Boy.",
+    beforeHeading: "Before Responsibility, There Was a Boy",
     before: [
       "Ayaan was nineteen, and his world was the size of a cricket ground behind the government school. Evenings were tape-ball matches until the light went, arguments over no-balls, chai on credit at the corner stall, and friends who never needed to be called because they were always already there.",
-      "He had a fast bowler's run-up and a head full of plans. A district trial in the spring. A degree, eventually. A life that would begin properly — someday, when he was ready.",
+      "He had a fast bowler's run-up and a head full of plans. A district trial in the spring. A degree, eventually. A real life that would start someday, once he was ready.",
     ],
-    changedHeading: "The Day Everything Changed.",
+    changedHeading: "The Day Everything Changed",
     changed: [
       "Then his father collapsed at the shop one afternoon, and someday arrived without asking.",
       "Hospital bills. A shutter that stayed down. A younger sister with a doctor's dream and school fees due. Within a month Ayaan was on a night bus to a city that did not know his name, a small bag on his lap, carrying a responsibility no one had prepared him for.",
     ],
-    quote: "Nobody asked him to leave. That was the hardest part — nobody had to.",
+    quote: "Nobody asked him to leave. That was the hardest part. Nobody had to.",
     moments: ["Sports", "Friends", "Laughter", "Freedom", "Dreams", "Simple happiness"],
   },
   forYou: {
-    kicker: "For the reader",
+    kicker: "",
     heading: "This Book Is For You If…",
     cards: [
       "You left home to earn.",
@@ -85,9 +85,9 @@ export const en = {
   },
   chapters: {
     kicker: "Inside the Book",
-    heading: "Eighteen Chapters. One Life, Left Behind.",
+    heading: "A look inside the book",
     intro:
-      "A glimpse into each chapter. Tap or hover a card to read a short preview — the rest is waiting inside the book.",
+      "18 chapters. Tap any chapter to read a few lines from it.",
     hint: "Tap to preview",
     label: "Chapter",
     items: [
@@ -99,7 +99,7 @@ export const en = {
       {
         title: "Friends, Laughter and a Carefree Life",
         preview:
-          "Sameer, Danish and Chhotu — a corner chai stall, borrowed motorbikes, and the belief that evenings would last forever.",
+          "Sameer, Danish and Chhotu. A corner chai stall, borrowed motorbikes, and evenings that felt like they would never end.",
       },
       {
         title: "The Day Everything Changed",
@@ -118,7 +118,7 @@ export const en = {
       {
         title: "The First Night Alone",
         preview:
-          "A shared room, a thin mattress, four strangers breathing in the dark — and a ceiling fan that sounded like home.",
+          "A shared room, a thin mattress, four strangers asleep in the dark, and a ceiling fan that sounded exactly like the one at home.",
       },
       {
         title: "When Money Becomes a Responsibility",
@@ -164,7 +164,7 @@ export const en = {
       },
       {
         title: "What I Gained",
-        preview: "Not success. Something quieter — and harder to take away.",
+        preview: "Not success. Something quieter, and harder to take away.",
       },
       {
         title: "For the Boy I Used to Be",
@@ -178,9 +178,9 @@ export const en = {
     ],
   },
   editions: {
-    kicker: "Editions",
-    heading: "Choose Your Edition.",
-    intro: "The same story in three languages. Every edition is a digital ebook at the same price.",
+    kicker: "",
+    heading: "Choose Your Edition",
+    intro: "The same book in English, Hindi or Urdu. Every edition is a digital ebook and costs the same.",
     primary: "Primary edition",
     items: {
       en: {
@@ -203,9 +203,9 @@ export const en = {
   },
   how: {
     kicker: "How It Works",
-    heading: "Ordering Is Simple and Personal.",
+    heading: "How to order",
     intro:
-      "There is no online checkout. Every order is handled personally on WhatsApp, so a real person helps you from first message to delivery.",
+      "There's no online checkout. You order on WhatsApp and we take it from there: payment details, verification and delivery all happen in the same chat.",
     steps: [
       { title: "Choose Your Edition", body: "Pick English, Hindi or Urdu." },
       {
@@ -225,7 +225,7 @@ export const en = {
         body: "After your payment is verified, your ebook will be delivered to you digitally on WhatsApp.",
       },
     ],
-    note: "Payment is verified manually by a person before the ebook is delivered. Please allow some time for verification.",
+    note: "We check every payment by hand before sending the ebook, so delivery isn't instant. Thanks for your patience.",
   },
   payment: {
     heading: "Payment Methods",
@@ -243,14 +243,14 @@ export const en = {
     items: [
       "Digital Ebook",
       "3 Language Editions",
-      "Manual Payment, Verified by a Person",
+      "Payment Checked by Hand",
       "WhatsApp Support",
       "Mobile Friendly",
     ],
   },
   faq: {
-    kicker: "FAQ",
-    heading: "Questions, Answered.",
+    kicker: "",
+    heading: "Frequently asked questions",
     items: [
       { q: "What is the price?", a: "The ebook is PKR 999." },
       { q: "Which languages are available?", a: "English, Hindi and Urdu. Every edition is PKR 999." },
@@ -282,10 +282,10 @@ export const en = {
     ],
   },
   reflections: {
-    kicker: "Reader Reflections",
-    heading: "In Their Own Words.",
+    kicker: "",
+    heading: "What readers say",
     placeholder: "Reader reflections will appear here.",
-    note: "Once readers share their thoughts, their words will live on this page.",
+    note: "Read the book and want to share what you thought? Send us a message on WhatsApp.",
   },
   instagram: {
     kicker: "On Instagram",
@@ -327,7 +327,7 @@ export const en = {
   },
   thankYou: {
     kicker: "Order Instructions",
-    heading: "Your Next Chapter Starts Here.",
+    heading: "Your Next Chapter Starts Here",
     lead: "Thank you for choosing The Life Left Behind.",
     stepsHeading: "To complete your order",
     steps: [

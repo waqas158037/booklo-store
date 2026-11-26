@@ -8,7 +8,7 @@ import { WhatsAppIcon } from "./icons";
 
 type Props = {
   edition?: EditionCode;
-  /** Visible label. Defaults to "ORDER THE EBOOK — PKR 999" */
+  /** Visible label. Defaults to "Order the Ebook · PKR 999" */
   label?: string;
   showPrice?: boolean;
   variant?: "gold" | "dark" | "light" | "outline-light";
@@ -66,7 +66,7 @@ export function OrderButton({
         {showPrice && (
           <>
             {" "}
-            <span aria-hidden="true">—</span> <span className="ltr-iso whitespace-nowrap">{book.price.display}</span>
+            <span aria-hidden="true">·</span> <span className="ltr-iso whitespace-nowrap">{book.price.display}</span>
           </>
         )}
       </span>

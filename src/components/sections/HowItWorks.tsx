@@ -23,7 +23,7 @@ export function HowItWorks() {
                 <span className="ltr-iso">{String(i + 1).padStart(2, "0")}</span>
               </span>
               <div className="pt-1 md:pt-5">
-                <h3 className="font-display text-xl text-ink">{step.title}</h3>
+                <h3 className="font-display text-lg font-semibold text-ink">{step.title}</h3>
                 <p className="mt-1.5 text-[0.95rem] text-muted">{step.body}</p>
               </div>
             </Reveal>

@@ -36,7 +36,7 @@ export function ThankYou() {
         <div className="container-x relative z-10 grid items-center gap-12 lg:grid-cols-[1.3fr_0.7fr]">
           <m.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}>
             <p className="tracking-label text-xs text-gold-soft">{t.thankYou.kicker}</p>
-            <h1 id="ty-title" className="mt-5 font-display text-4xl leading-[1.06] font-medium text-balance sm:text-6xl">
+            <h1 id="ty-title" className="mt-5 font-display text-[2.1rem] leading-[1.15] font-semibold text-balance sm:text-5xl">
               {t.thankYou.heading}
             </h1>
             <p className="mt-6 text-lg text-beige/85">{t.thankYou.lead}</p>

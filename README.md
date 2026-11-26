@@ -8,7 +8,7 @@ order-instructions page.
 
 > *Some dreams are not abandoned. They are sacrificed for the people we love.*
 
-Built with **Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · Framer Motion**. Fully static,
+Built with **Next.js 16 (App Router), React 19 · TypeScript · Tailwind CSS 4 · Framer Motion**. Fully static,
 ready for **Vercel**.
 
 ---
@@ -76,6 +76,7 @@ Everything editable lives in one place — nothing is hard-coded inside componen
 | Reader reflections (testimonials) | `src/content/reflections.ts` — **real, permitted quotes only** |
 | Privacy / Terms / Refund text | `src/content/legal.ts` |
 | Colours & fonts | `src/app/globals.css` (`@theme`) and `src/app/layout.tsx` |
+| Hero image (3D book mockup) | `public/images/hero-book.webp` (path in `src/config/book.ts` → `heroImage`) |
 | Cover / logo artwork | `brand/cover.svg`, `brand/booklo-icon.svg`, `src/components/brand/Logo.tsx`, `src/app/icon.svg` (original: `brand/booklo-logo-original.png`) |
 
 ### Environment variables

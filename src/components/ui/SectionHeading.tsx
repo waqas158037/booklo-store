@@ -20,7 +20,7 @@ export function SectionHeading({ kicker, title, intro, tone = "light", align = "
       )}
       <h2
         id={id}
-        className={`font-display text-[2.1rem] leading-[1.12] font-medium text-balance sm:text-5xl ${
+        className={`font-display text-[1.9rem] leading-[1.2] font-semibold text-balance sm:text-[2.6rem] ${
           tone === "dark" ? "text-ivory" : "text-ink"
         }`}
       >

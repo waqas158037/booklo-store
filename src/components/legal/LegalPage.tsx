@@ -7,7 +7,7 @@ export function LegalPage({ doc }: { doc: LegalDoc }) {
     <article className="bg-paper pt-32 pb-24" lang="en" dir="ltr">
       <div className="container-x max-w-3xl">
         <p className="tracking-label text-xs text-gold-deep">{site.brandName}</p>
-        <h1 className="mt-4 font-display text-4xl font-medium text-ink sm:text-5xl">{doc.title}</h1>
+        <h1 className="mt-4 font-display text-4xl font-semibold text-ink sm:text-5xl">{doc.title}</h1>
         <p className="mt-3 text-sm text-muted">
           Last updated: <time dateTime={doc.updated}>{doc.updated}</time>
         </p>
@@ -18,7 +18,7 @@ export function LegalPage({ doc }: { doc: LegalDoc }) {
         <div className="mt-10 space-y-10">
           {doc.sections.map((s) => (
             <section key={s.heading}>
-              <h2 className="font-display text-2xl text-ink">{s.heading}</h2>
+              <h2 className="font-display text-xl font-semibold text-ink">{s.heading}</h2>
               <div className="mt-3 space-y-3 text-[1.02rem] text-muted">
                 {s.body.map((p) => (
                   <p key={p.slice(0, 30)}>{p}</p>

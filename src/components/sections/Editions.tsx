@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { OrderButton } from "@/components/ui/OrderButton";
 import { Reveal } from "@/components/ui/Reveal";
 
-const scriptClass = { en: "font-display", hi: "font-[family-name:var(--font-deva-serif)]", ur: "font-[family-name:var(--font-nastaliq)]" } as const;
+const scriptClass = { en: "font-serif", hi: "font-[family-name:var(--font-deva-serif)]", ur: "font-[family-name:var(--font-nastaliq)]" } as const;
 
 export function Editions() {
   const { t, locale } = useLanguage();
@@ -34,7 +34,7 @@ export function Editions() {
                   <p lang={ed.code} className={`text-4xl leading-[1.6] text-brown ${scriptClass[ed.code]}`} dir={ed.code === "ur" ? "rtl" : "ltr"}>
                     {item.native}
                   </p>
-                  <h3 className="mt-2 font-display text-2xl text-ink">{item.label}</h3>
+                  <h3 className="mt-2 font-display text-xl font-semibold text-ink">{item.label}</h3>
                   <p className="mt-3 flex-1 text-[0.95rem] text-muted">{item.desc}</p>
                   <div className="mt-7 flex items-baseline gap-2 border-t border-beige pt-6">
                     <span className="ltr-iso font-display text-3xl font-semibold text-ink">{book.price.display}</span>

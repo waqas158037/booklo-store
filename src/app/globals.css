@@ -10,7 +10,7 @@
   --color-brown-deep: #4a3627;
   --color-ink: #1c1a17;
   --color-ink-soft: #2a2622;
-  --color-muted: #5d554c; /* body text on ivory — 7:1 contrast */
+  --color-muted: #5d554c; /* body text on ivory, 7:1 contrast */
   --color-gold: #b8945a;
   --color-gold-soft: #c9a66b;
   --color-gold-deep: #8a6a3b; /* gold text on light backgrounds */
@@ -18,24 +18,29 @@
 
   --font-display: var(--font-display-active);
   --font-sans: var(--font-body-active);
+  --font-serif: var(--font-serif-active);
 
   --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* Script-aware font stacks. Switched by <html lang> set from the language selector. */
 :root {
-  --font-display-active: var(--font-playfair), Georgia, "Times New Roman", serif;
-  --font-body-active: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
-  --leading-body: 1.7;
+  /* Poppins for headings, body and UI; Playfair only for the book title and quotes */
+  --font-display-active: var(--font-poppins), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body-active: var(--font-poppins), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif-active: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --leading-body: 1.75;
 }
 html[lang="hi"] {
-  --font-display-active: var(--font-deva-serif), var(--font-playfair), serif;
-  --font-body-active: var(--font-deva-sans), var(--font-inter), sans-serif;
+  --font-display-active: var(--font-deva-sans), var(--font-poppins), sans-serif;
+  --font-body-active: var(--font-deva-sans), var(--font-poppins), sans-serif;
+  --font-serif-active: var(--font-deva-serif), var(--font-playfair), serif;
   --leading-body: 1.85;
 }
 html[lang="ur"] {
   --font-display-active: var(--font-nastaliq), serif;
-  --font-body-active: var(--font-nastaliq), var(--font-inter), sans-serif;
+  --font-body-active: var(--font-nastaliq), var(--font-poppins), sans-serif;
+  --font-serif-active: var(--font-nastaliq), serif;
   --leading-body: 2.15;
 }
 
@@ -167,7 +172,7 @@ html[lang="ur"] {
   }
 }
 
-/* Nastaliq and Devanagari have no true italics — avoid synthetic slanting */
+/* Nastaliq and Devanagari have no true italics, avoid synthetic slanting */
 html[lang="ur"] .italic,
 html[lang="hi"] .italic {
   font-style: normal;
@@ -183,6 +188,13 @@ html[lang="hi"] h1.brand-title,
 html[lang="ur"] h1.brand-title {
   letter-spacing: 0.06em !important;
 }
-.font-display {
-  font-variant-numeric: lining-nums;
+@layer base {
+  .font-display {
+    font-variant-numeric: lining-nums;
+    letter-spacing: -0.015em;
+  }
+  html[lang="ur"] .font-display,
+  html[lang="hi"] .font-display {
+    letter-spacing: 0;
+  }
 }

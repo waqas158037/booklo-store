@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Noto_Nastaliq_Urdu, Noto_Sans_Devanagari, Noto_Serif_Devanagari, Playfair_Display } from "next/font/google";
+import { Poppins, Noto_Nastaliq_Urdu, Noto_Sans_Devanagari, Noto_Serif_Devanagari, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { site } from "@/config/site";
 import { LanguageProvider } from "@/i18n/LanguageProvider";
@@ -17,7 +17,12 @@ const playfair = Playfair_Display({
   variable: "--font-playfair",
   display: "swap",
 });
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-poppins",
+  display: "swap",
+});
 // Script fonts are only downloaded when Hindi or Urdu text is actually rendered.
 const devaSerif = Noto_Serif_Devanagari({
   subsets: ["devanagari"],
@@ -56,7 +61,7 @@ export const metadata: Metadata = {
     description: site.seo.description,
     locale: site.seo.locale,
     alternateLocale: [...site.seo.alternateLocales],
-    images: [{ url: site.seo.ogImage, width: 1200, height: 630, alt: "The Life Left Behind — ebook cover" }],
+    images: [{ url: site.seo.ogImage, width: 1200, height: 630, alt: "The Life Left Behind ebook cover" }],
   },
   twitter: {
     card: "summary_large_image",
@@ -80,7 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       dir="ltr"
-      className={`${playfair.variable} ${inter.variable} ${devaSerif.variable} ${devaSans.variable} ${nastaliq.variable}`}
+      className={`${playfair.variable} ${poppins.variable} ${devaSerif.variable} ${devaSans.variable} ${nastaliq.variable}`}
       suppressHydrationWarning
     >
       <body>

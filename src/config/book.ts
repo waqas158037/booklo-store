@@ -19,7 +19,13 @@ export const book = {
     width: 1200,
     height: 1800,
   },
-  /** Editions — all the same price. `messageName` is used in WhatsApp messages. */
+  /** 3D book mockup shown in the hero (transparent background) */
+  heroImage: {
+    src: "/images/hero-book.webp",
+    width: 620,
+    height: 1067,
+  },
+  /** Editions, all the same price. `messageName` is used in WhatsApp messages. */
   editions: [
     { code: "en", messageName: "English", primary: true },
     { code: "hi", messageName: "Hindi", primary: false },

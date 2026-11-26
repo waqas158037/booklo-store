@@ -14,7 +14,7 @@ export function Faq() {
         <div className="divide-y divide-beige border-y border-beige lg:col-span-8">
           {t.faq.items.map((item, i) => (
             <details key={i} className="group py-1" name="faq">
-              <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-6 py-4 font-display text-lg text-ink sm:text-xl [&::-webkit-details-marker]:hidden">
+              <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-6 py-4 font-display text-base font-medium text-ink sm:text-lg [&::-webkit-details-marker]:hidden">
                 {item.q}
                 <span
                   aria-hidden="true"

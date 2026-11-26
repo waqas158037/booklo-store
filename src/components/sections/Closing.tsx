@@ -11,7 +11,7 @@ export function Closing() {
     <section aria-label={t.closing.lines[0]} className="grain relative overflow-hidden bg-ink py-28 text-center text-ivory sm:py-40">
       <div aria-hidden="true" className="animate-drift-light absolute inset-x-0 bottom-[-30%] mx-auto h-[70%] w-[90%] rounded-full bg-[radial-gradient(closest-side,rgba(240,201,142,0.22),transparent)]" />
       <div className="container-x relative z-10">
-        <div className="mx-auto max-w-3xl space-y-3 font-display text-3xl leading-tight text-balance sm:text-5xl">
+        <div className="mx-auto max-w-3xl space-y-3 font-serif text-3xl leading-tight text-balance sm:text-5xl">
           {t.closing.lines.map((line, i) => (
             <m.p
               key={i}

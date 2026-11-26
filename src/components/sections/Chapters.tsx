@@ -49,7 +49,7 @@ export function Chapters() {
                       +
                     </span>
                   </span>
-                  <span className="mt-4 font-display text-xl leading-snug text-ivory">{ch.title}</span>
+                  <span className="mt-4 font-display text-lg leading-snug font-medium text-ivory">{ch.title}</span>
                   <span
                     id={`ch-${i}`}
                     className={`grid transition-[grid-template-rows,opacity] duration-500 ease-[var(--ease-cinema)] ${
@@ -57,7 +57,7 @@ export function Chapters() {
                     }`}
                   >
                     <span className="overflow-hidden">
-                      <span className="block pt-4 font-display text-[1.05rem] leading-relaxed text-beige/75 italic">{ch.preview}</span>
+                      <span className="block pt-4 font-serif text-[1.05rem] leading-relaxed text-beige/75 italic">{ch.preview}</span>
                     </span>
                   </span>
                 </button>

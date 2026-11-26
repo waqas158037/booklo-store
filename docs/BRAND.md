@@ -37,11 +37,11 @@ Exports: cover (site), Instagram 4:5 post, 1:1 square, 9:16 Story/Reel, 1200×63
 | Booklo Orange | `#FF7A1A` | Logo only |
 
 ## Type
-- Display / quotes: **Playfair Display** (500/600, italic for quotes)
-- Body / UI: **Inter**
-- Hindi: **Noto Serif Devanagari** / **Noto Sans Devanagari**
+- Headings, body, buttons, navigation: **Poppins** (400/500/600/700)
+- Book title, tagline and quotes: **Playfair Display** (the same serif as the cover)
+- Hindi: **Noto Sans Devanagari** (Noto Serif Devanagari for quotes)
 - Urdu: **Noto Nastaliq Urdu**
-- The English title is always set in Playfair, uppercase, generous tracking.
+- No em dashes in website copy.
 
 ## Voice
 Quiet, specific, honest. Scenes over slogans. Never "life-changing", never "100%", never invented praise.

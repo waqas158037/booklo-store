@@ -5,7 +5,7 @@ import { useRef } from "react";
 import { m, useScroll, useTransform } from "framer-motion";
 import { book } from "@/config/book";
 import { useLanguage } from "@/i18n/LanguageProvider";
-import { BookCover } from "@/components/brand/BookCover";
+import Image from "next/image";
 import { OrderButton } from "@/components/ui/OrderButton";
 import { ArrowIcon } from "@/components/ui/icons";
 
@@ -83,7 +83,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1.2, ease, delay: 0.75 }}
-            className="mt-7 max-w-xl border-s-2 border-gold/70 ps-5 font-display text-xl leading-snug text-beige italic sm:text-2xl"
+            className="mt-7 max-w-xl border-s-2 border-gold/70 ps-5 font-serif text-xl leading-snug text-beige italic sm:text-2xl"
           >
             “{t.hero.tagline}”
           </m.blockquote>
@@ -127,11 +127,19 @@ export function Hero() {
           initial={{ opacity: 0, y: 40, rotate: -2 }}
           animate={{ opacity: 1, y: 0, rotate: 0 }}
           transition={{ duration: 1.4, ease, delay: 0.35 }}
-          className="relative mx-auto w-[62%] max-w-[420px] sm:w-[48%] lg:w-full"
+          className="relative mx-auto w-[64%] max-w-[400px] sm:w-[46%] lg:w-full"
         >
           <div aria-hidden="true" className="absolute -inset-10 -z-10 rounded-full bg-[radial-gradient(closest-side,rgba(201,166,107,0.28),transparent)] blur-2xl" />
           <div className="animate-float-slow">
-            <BookCover alt={t.hero.coverAlt} priority sizes="(min-width: 1024px) 420px, (min-width: 640px) 48vw, 62vw" />
+            <Image
+              src={book.heroImage.src}
+              width={book.heroImage.width}
+              height={book.heroImage.height}
+              alt={t.hero.coverAlt}
+              priority
+              sizes="(min-width: 1024px) 400px, (min-width: 640px) 46vw, 64vw"
+              className="h-auto w-full drop-shadow-[0_40px_50px_rgba(0,0,0,0.6)]"
+            />
           </div>
         </m.div>
       </div>

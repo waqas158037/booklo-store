@@ -50,13 +50,16 @@ export function Navbar() {
 
   return (
     <>
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-500 ${
-        solid ? "bg-ink/88 shadow-[0_1px_0_rgba(243,234,219,0.08)] backdrop-blur-md" : "bg-transparent"
-      }`}
-    >
-      <nav aria-label={t.a11y.mainNav} className="container-x flex h-16 items-center justify-between gap-4 text-ivory md:h-[4.5rem]">
-        <Link href="/#home" className="shrink-0 rounded-md" aria-label={`${site.brandName} — Home`}>
+    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
+      <nav
+        aria-label={t.a11y.mainNav}
+        className={`mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 rounded-full border ps-5 pe-2 text-ivory transition-[background-color,border-color,box-shadow] duration-500 md:h-16 md:ps-6 ${
+          solid
+            ? "border-ivory/12 bg-ink/85 shadow-[0_12px_32px_-12px_rgba(0,0,0,0.6)] backdrop-blur-md"
+            : "border-ivory/15 bg-ink/35 backdrop-blur-sm"
+        }`}
+      >
+        <Link href="/#home" className="shrink-0 rounded-md" aria-label={`${site.brandName} home`}>
           <Logo tone="ivory" />
         </Link>
 
@@ -81,7 +84,7 @@ export function Navbar() {
         <button
           ref={menuButton}
           type="button"
-          className="relative -me-2 inline-flex h-11 w-11 items-center justify-center rounded-full lg:hidden"
+          className="relative inline-flex h-11 w-11 items-center justify-center rounded-full lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? t.a11y.menuClose : t.a11y.menuOpen}
@@ -106,9 +109,9 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed inset-x-0 top-16 bottom-0 z-[49] overflow-y-auto bg-ink text-ivory lg:hidden"
+            className="fixed inset-x-3 top-[4.6rem] bottom-3 z-[49] overflow-y-auto rounded-3xl border border-ivory/12 bg-ink text-ivory shadow-2xl sm:inset-x-5 lg:hidden"
           >
-            <div className="container-x flex min-h-full flex-col pt-6 pb-[calc(2rem+env(safe-area-inset-bottom))]">
+            <div className="flex min-h-full flex-col px-6 pt-4 pb-[calc(1.5rem+env(safe-area-inset-bottom))]">
               <ul className="flex flex-col">
                 {site.nav.map((item, i) => (
                   <m.li
@@ -118,7 +121,7 @@ export function Navbar() {
                     transition={{ delay: 0.05 * i + 0.08, duration: 0.4 }}
                     className="border-b border-ivory/10"
                   >
-                    <Link href={item.href} onClick={() => setOpen(false)} className="flex items-center justify-between py-4 font-display text-2xl">
+                    <Link href={item.href} onClick={() => setOpen(false)} className="flex items-center justify-between py-4 font-display text-xl font-medium">
                       {t.nav[item.id]}
                       <span className="text-sm text-gold-soft" aria-hidden="true">
                         0{i + 1}
