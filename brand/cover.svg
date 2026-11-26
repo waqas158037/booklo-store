@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2400" width="1600" height="2400">
+  <title>THE LIFE LEFT BEHIND — cover</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#110f0d"/>
+      <stop offset="0.34" stop-color="#1d1915"/>
+      <stop offset="0.52" stop-color="#3a2b20"/>
+      <stop offset="0.6" stop-color="#7a5232"/>
+      <stop offset="0.628" stop-color="#b98252"/>
+      <stop offset="0.63" stop-color="#1a1511"/>
+      <stop offset="1" stop-color="#0c0a08"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1010" cy="1505" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f0c98e" stop-opacity="0.85"/>
+      <stop offset="0.18" stop-color="#d79a5c" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#8a5a35" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#8a5a35" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b4c33"/>
+      <stop offset="0.12" stop-color="#3a2c21"/>
+      <stop offset="1" stop-color="#16120f"/>
+    </linearGradient>
+    <linearGradient id="fadeLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.15"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fieldMask"><rect x="0" y="1100" width="760" height="700" fill="url(#fadeLeft)"/></mask>
+    <radialGradient id="flood" r="1">
+      <stop offset="0" stop-color="#f7e3bd" stop-opacity="0.9"/>
+      <stop offset="0.3" stop-color="#e8c58f" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#e8c58f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0.55"/>
+      <stop offset="0.25" stop-color="#000" stop-opacity="0"/>
+      <stop offset="0.75" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.55" stop-color="#0b0907"/>
+      <stop offset="1" stop-color="#6a4a2e"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.45  0 0 0 0 0.4  0 0 0 0.09 0"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="haze"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+
+  <!-- Sky and ground -->
+  <rect width="1600" height="2400" fill="url(#sky)"/>
+  <!-- Thin dusk cloud bands -->
+  <g opacity="0.16" fill="#c79a6a" filter="url(#soft)">
+    <rect x="-40" y="1188" width="980" height="10" rx="5"/>
+    <rect x="620" y="1252" width="1100" height="8" rx="4"/>
+    <rect x="120" y="1320" width="820" height="7" rx="3.5"/>
+  </g>
+  <rect width="1600" height="2400" fill="url(#glow)"/>
+
+  <!-- Distant city on the horizon -->
+  <g fill="#231b15" filter="url(#haze)">
+    <path d="M700 1512V1480h22v-30h18v18h26v-56h14v-14h10v14h14v70h30v-40h40v50h18v-96h8v-10h8v10h8v96h26v-58h34v46h20v-74h12v-22h6v22h12v74h28v-36h44v28h22v-62h30v62h26v-28h40v48z"/>
+  </g>
+  <g fill="#f2c787" opacity="0.7">
+    <rect x="782" y="1430" width="3" height="4"/><rect x="792" y="1444" width="3" height="4"/>
+    <rect x="868" y="1440" width="3" height="4"/><rect x="882" y="1458" width="3" height="4"/>
+    <rect x="958" y="1452" width="3" height="4"/><rect x="1000" y="1426" width="3" height="4"/>
+    <rect x="1012" y="1440" width="3" height="4"/><rect x="1088" y="1466" width="3" height="4"/>
+    <rect x="1140" y="1460" width="3" height="4"/><rect x="1186" y="1476" width="3" height="4"/>
+  </g>
+
+  <!-- Faded cricket ground and floodlights, left -->
+  <g mask="url(#fieldMask)">
+    <ellipse cx="330" cy="1600" rx="420" ry="62" fill="#3b3a2b" opacity="0.55"/>
+    <ellipse cx="330" cy="1600" rx="150" ry="18" fill="#57533d" opacity="0.5"/>
+    <rect x="318" y="1590" width="24" height="20" fill="#6d6649" opacity="0.5"/>
+    <g stroke="#2a241d" stroke-width="5">
+      <line x1="140" y1="1590" x2="140" y2="1280"/>
+      <line x1="560" y1="1575" x2="560" y2="1300"/>
+    </g>
+    <rect x="110" y="1262" width="60" height="24" rx="3" fill="#3a3127"/>
+    <rect x="534" y="1284" width="52" height="20" rx="3" fill="#3a3127"/>
+    <circle cx="140" cy="1272" r="120" fill="url(#flood)" opacity="0.55"/>
+    <circle cx="560" cy="1294" r="95" fill="url(#flood)" opacity="0.4"/>
+  </g>
+
+  <!-- Warm reflection on the ground just below the horizon -->
+  <defs>
+    <linearGradient id="groundGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6e4a2d" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#6e4a2d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="1512" width="1600" height="170" fill="url(#groundGlow)"/>
+
+  <!-- Road -->
+  <path d="M440 2400 L992 1512 L1008 1512 L1360 2400 Z" fill="url(#road)"/>
+  <path d="M440 2400 L992 1512" stroke="#8d6a4a" stroke-opacity="0.35" stroke-width="3"/>
+  <path d="M1360 2400 L1008 1512" stroke="#8d6a4a" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- Centre markings -->
+  <g fill="#c9a274" opacity="0.32">
+    <path d="M997 1560h6l2 22h-10z"/>
+    <path d="M992 1640h16l4 44h-24z"/>
+    <path d="M983 1770h34l8 80h-50z"/>
+    <path d="M970 1930h60l10 96h-80z"/>
+  </g>
+
+  <!-- A departing bus: two tail lights far down the road -->
+  <g>
+    <rect x="985" y="1500" width="30" height="13" rx="2" fill="#1a1410"/>
+    <circle cx="989" cy="1509" r="2.6" fill="#ff6b4a"/>
+    <circle cx="1011" cy="1509" r="2.6" fill="#ff6b4a"/>
+    <circle cx="1000" cy="1509" r="22" fill="#ff6b4a" opacity="0.12"/>
+  </g>
+
+  <!-- Figure walking away, with a small travel bag -->
+  <g transform="translate(906 1666)">
+    <ellipse cx="40" cy="214" rx="46" ry="7" fill="#000" opacity="0.45"/>
+    <path d="M40 214 L-12 420" stroke="#000" stroke-opacity="0.22" stroke-width="26" stroke-linecap="round"/>
+    <g fill="url(#rim)">
+      <!-- legs mid-stride -->
+      <path d="M26 118 L18 210 L30 212 L40 132 Z"/>
+      <path d="M44 120 L58 206 L70 203 L56 116 Z"/>
+      <!-- torso / jacket -->
+      <path d="M16 46 C18 36 30 32 40 32 C50 32 62 36 64 46 L66 122 C54 126 26 126 14 122 Z"/>
+      <!-- arms -->
+      <path d="M16 50 L8 110 L15 112 L24 58 Z"/>
+      <path d="M64 50 L72 104 L65 107 L57 58 Z"/>
+      <!-- neck and head -->
+      <rect x="35" y="22" width="10" height="14" rx="3"/>
+      <ellipse cx="40" cy="14" rx="12" ry="14"/>
+    </g>
+    <!-- bag strap and bag -->
+    <path d="M58 40 L22 96" stroke="#4b3524" stroke-width="3.2"/>
+    <rect x="-2" y="88" width="40" height="28" rx="6" fill="#3b2a1d"/>
+    <rect x="-2" y="88" width="40" height="28" rx="6" fill="none" stroke="#8a6440" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+
+  <rect width="1600" height="2400" fill="url(#vignette)"/>
+  <rect width="1600" height="2400" filter="url(#grain)"/>
+
+  <!-- Typography -->
+  <g font-family="'Playfair Display', 'DM Serif Display', Georgia, serif" fill="#f3eadb" text-anchor="middle">
+    <text x="800" y="356" font-size="150" font-weight="500" letter-spacing="22">THE LIFE</text>
+    <text x="800" y="560" font-size="214" font-weight="600" letter-spacing="30">LEFT</text>
+    <text x="800" y="790" font-size="214" font-weight="600" letter-spacing="30">BEHIND</text>
+  </g>
+  <line x1="700" y1="880" x2="900" y2="880" stroke="#c9a66b" stroke-width="2.5"/>
+
+  <g font-family="'Playfair Display', Georgia, serif" font-style="italic" fill="#efe3cf" fill-opacity="0.9" text-anchor="middle" font-size="46">
+    <text x="800" y="2128">Some dreams are not abandoned.</text>
+    <text x="800" y="2194">They are sacrificed for the people we love.</text>
+  </g>
+
+  <!-- Imprint mark: Booklo Store -->
+  <g transform="translate(768 2256) scale(1)">
+    <path d="M31 40C25 34.5 16 32.6 8 34.2V9.2C16.4 7.4 25.6 9.6 31 15.4Z" fill="none" stroke="#efe3cf" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M33 15.4C38.4 9.6 47.6 7.4 56 9.2V34.2C48 32.6 39 34.5 33 40Z" fill="#ff7a1a"/>
+    <path d="M3.5 37.5C13.5 35.2 25 37.2 32 44C39 37.2 50.5 35.2 60.5 37.5" fill="none" stroke="#efe3cf" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+</svg>
